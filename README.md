@@ -6,7 +6,7 @@ Passionate Android Developer with 4.5+ years of experience in designing, develop
 
 ### 🚀 About Me
 
-* 📱 Android Developer with 2.5+ years of experience
+* 📱 Android Developer with 4.5+ years of experience
 * 💙 Flutter Developer
 * 🔗 Experienced in REST API Integration
 * 📍 Based in Uttar Pradesh, India
