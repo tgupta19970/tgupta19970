@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there 👋, I'm Tushar Gupta
 
-<!--
-**tgupta19970/tgupta19970** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Android Developer | Flutter Developer
 
-Here are some ideas to get you started:
+Passionate Android Developer with 4.5+ years of experience in designing, developing, and maintaining mobile applications. Skilled in Java, Android SDK, Flutter, REST API integration, and modern mobile architectures. Passionate about creating intuitive, scalable, and user-friendly mobile applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+* 📱 Android Developer with 2.5+ years of experience
+* 💙 Flutter Developer
+* 🔗 Experienced in REST API Integration
+* 📍 Based in Uttar Pradesh, India
+* 🌱 Continuously learning new technologies and best practices in mobile development
+
+### 🛠️ Tech Stack
+
+**Mobile Development**
+
+* Android (Java)
+* Flutter (Dart)
+
+**Backend & APIs**
+
+* REST APIs
+* Firebase
+* MySQL
+
+**Tools & Technologies**
+
+* Git & GitHub
+* Android Studio
+* VS Code
+* Postman
+
+### 📌 Featured Projects
+
+* Dealer Visit Management App
+* Employee Badge & Recognition App
+* Eye Blink Face Detection using ML Kit
+* Expense Tracker App
+* Attendance Management App
+
+### 📫 Connect With Me
+
+* LinkedIn: [https://www.linkedin.com/in/tushar-gupta-272192215/?isSelfProfile=false]
+* Email: [tusharkansal09451@gamil.com]
+
+⭐ Open to collaborating on Android and Flutter projects.
