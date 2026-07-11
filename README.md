@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Tushar Gupta
+# Hi there 👋, I'm Tushar
 
 ## Android Developer | Flutter Developer
 
